@@ -2,7 +2,7 @@
 
 **A private AI assistant that runs open-weight models directly on your PC.**
 
-**Built by 0corexpsx. Supercharged by Genesys Labs Studios.** Free and open source (GNU GPL v3). If Uma helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/0corexpsx). Website: [0corexpsx.com](https://www.0corexpsx.com/)
+**Built by 0corexpsx. Supercharged by Genesys Labs Studios.** Free and open source (GNU GPL v3). If Uma helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/0corexpsx). Website: [Uma LLM](https://0corexpsx.com/)
 
 No account, no cloud, no subscription. Uma downloads an open-weight model, installs its own llama.cpp engine and runs everything on your own hardware. It works inside the folder you choose, or across the whole PC when you allow it, and it can share the work of one model across several PCs on your network.
 
@@ -32,7 +32,7 @@ No account, no cloud, no subscription. Uma downloads an open-weight model, insta
 
 ### Windows installer
 
-Download the latest installer, `Uma-LLM-Setup-<version>.exe`, from the [Releases](../../releases) page or from the [Uma website](https://ocorex.genesyslabs.it), and run it. The installer is per-user and does not need administrator rights. Once installed, Uma finds new versions by itself and updates in the background.
+Download the latest installer, `Uma-LLM-Setup-<version>.exe`, from the [Releases](../../releases) page or from the [Uma LLM website](https://0corexpsx.com/), and run it. The installer is per-user and does not need administrator rights. Once installed, Uma finds new versions by itself and updates in the background.
 
 If you build Uma yourself (see [Development](#development)), the installer is created in the `release/` folder and `release/win-unpacked/Uma LLM.exe` runs without installing.
 
