@@ -2,7 +2,8 @@
 
 **A private AI assistant that runs open-weight models directly on your PC.**
 
-**Built by 0corexpsx. Supercharged by Genesys Labs Studios.** Free and open source (GNU GPL v3). If Uma helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/0corexpsx). Website: [Uma LLM](https://0corexpsx.com/)
+**Built by 0corexpsx. Supercharged by Genesys Labs Studios.** Free and open source (GNU GPL v3). If Uma helps you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/0corexpsx). 
+Official Website: [Uma LLM](https://0corexpsx.com/)  http://www.umallm.com/  https://0corexpsx.com/
 
 No account, no cloud, no subscription. Uma downloads an open-weight model, installs its own llama.cpp engine and runs everything on your own hardware. It works inside the folder you choose, or across the whole PC when you allow it, and it can share the work of one model across several PCs on your network.
 
